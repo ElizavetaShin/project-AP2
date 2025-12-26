@@ -1,0 +1,180 @@
+@media (max-width: 768px) {
+  section {
+    flex-direction: column-reverse;
+    height: auto;
+  }
+  
+  .section--planets {
+    background-image: url('../svg/second-bg-mobile.svg');
+  }
+  
+  .section.section--atoms {
+    flex-direction: column;
+    padding-top: 50px;
+  }
+  
+  .section-column--wide,
+  .section-column--narrow,
+  .planet,
+  .planet--one,
+  .planet--two,
+  .planet--three,
+  .chemical-bottom-left,
+  .chemical-right,
+  .section-column--text {
+    width: 100%;
+  }
+  
+  .scroll-track {
+    gap: 1rem;
+    height: 100%;
+    animation: paused;
+  }
+  
+  .scroll-track img {
+    display: none;
+  }
+  
+  .scroll-track img:first-child {
+    display: block;
+    margin: 0 auto;
+  }
+  
+  .scroll-container {
+    padding: 0;
+  }
+  
+  .planets-container {
+    flex-direction: column;
+    justify-content: center;
+  }
+  
+  .planet {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .planet img {
+    max-width: 100%;
+    width: 100%;
+  }
+  
+  .line-track {
+    width: 250%;
+    height: 90px;
+  }
+  
+  .chemical-top {
+    height: auto;
+    flex-direction: column;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(2, auto);
+  }
+  
+  .chemical-top--dark img {
+    display: block;
+    margin: 0 auto;
+  }
+  
+  .chemical-box {
+    flex-direction: column;
+  }
+  
+  .chemical-item {
+    padding: 55px;
+  }
+  
+  .chemical-right img:nth-child(1) {
+    animation: rotateMobile1 4s ease-in-out infinite;
+    width: 80%;
+    display: block;
+    margin: 0 auto;
+  }
+  
+  .chemical-right img:nth-child(2) {
+    animation: rotateMobile2 2s ease-in-out infinite;
+  }
+  
+  .chemical-right img:nth-child(3) {
+    animation: rotateMobile3 3s ease-in-out infinite;
+    width: 80%;
+    display: block;
+    margin: 0 auto;
+  }
+  
+  .section-column.section-column--wide.section-column--dark {
+    padding: 25px;
+  }
+  
+  .footer {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: auto auto auto;
+    gap: 10px;
+    padding: 20px;
+  }
+  
+    .section{
+    height: auto;
+  }
+  .chemical-top--dark img{
+    width: 100%;
+    height: 100%;
+  }
+  .footer span {
+    margin: 0;
+    font-size: 17px;
+  }
+  
+  .footer span:nth-child(1),
+  .footer span:nth-child(2) {
+    justify-self: start;
+  }
+  
+  .footer span:nth-child(3) {
+    justify-self: end;
+    margin-top: 10px;
+  }
+}
+
+@media (min-width: 768px) {
+  .chemical-right img {
+    width: 110%;
+    margin-left: -25%;
+    z-index: 99;
+    position: relative;
+  }
+
+}
+
+@media (max-width: 1440px) {
+  .line-track {
+    width: 100vw;
+    left: 0;
+    transform: translateX(-50%);
+  }
+  
+  .line-track img,
+  .line-track svg {
+    width: 100vw;
+    height: 100px;
+  }
+}
+
+@media (max-width: 768px) {
+  .line-track {
+    width: 768px;
+    height: 90px;
+  }
+  
+  .line-track img,
+  .line-track svg {
+    width: 1500px;
+    height: auto;
+  }
+  .line-track{
+    top: -20px;
+  }
+}
